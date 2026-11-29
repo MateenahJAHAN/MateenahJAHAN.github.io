@@ -538,6 +538,24 @@
         "mmap_lab",
         "myeloma_account"
       ]
+    },
+    {
+      "id": "p59_y_calls",
+      "label": "Single-cell Y-loss calls",
+      "type": "output",
+      "summary": "At lower sequencing depth, more of the same cells were classified as Y-negative. Across nine Y-expressing lines the median rose from 2% at full depth to 78% at 500 RNA molecules per cell. Claude Code ran the analysis and drafted the note for the fellowship authors’ review.",
+      "source_ids": [
+        "p59_y_note",
+        "p59_y_depth"
+      ],
+      "figure": {
+        "src": "assets/research/tahoe-y-calls.png",
+        "source": "https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/blob/main/analysis/part_c/note/figures/fig1_percell.pdf",
+        "caption": "Per-cell Y calls in Tahoe-100M. Panel D follows the same cells as sequencing depth falls.",
+        "alt": "Five panels compare a Y-expression threshold across cell lines and sequencing depths. Panel D shows more cells classified as Y-negative as fewer molecules are sampled.",
+        "width": 1978,
+        "height": 2106
+      }
     }
   ],
   "edges": [
@@ -983,13 +1001,24 @@
         "myeloma_account",
         "mmap_lab"
       ]
+    },
+    {
+      "id": "p59-y-calls",
+      "source": "p59",
+      "target": "p59_y_calls",
+      "type": "output",
+      "label": "Follow-up note",
+      "reverse_label": "Fellowship study",
+      "source_ids": [
+        "p59_y_note"
+      ]
     }
   ],
   "sources": [
     {
       "id": "p59",
       "label": "CMap and GTEx screen",
-      "url": "https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences#how-the-analysis-developed"
+      "url": "https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences#how-the-fellowship-reached-this-question"
     },
     {
       "id": "p59phase2",
@@ -1220,6 +1249,16 @@
       "id": "refusal_study_contributions",
       "label": "Study contributions",
       "url": "https://github.com/MateenahJAHAN/refusal-categories/blob/main/CONTRIBUTIONS.md"
+    },
+    {
+      "id": "p59_y_note",
+      "label": "Follow-up note (review draft, PDF)",
+      "url": "https://mateenahjahan.github.io/assets/papers/y-loss-calls.pdf"
+    },
+    {
+      "id": "p59_y_depth",
+      "label": "Sequencing-depth results by cell line",
+      "url": "https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/blob/main/verification/source_replay/part_c/percell/e1_thinning.tsv"
     }
   ]
 }
