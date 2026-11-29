@@ -14,7 +14,7 @@
       "group": "Computational biology",
       "figure": {
         "src": "assets/research/fellowship-study-design.png",
-        "source": "https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/blob/main/manuscript/figures/fig1_design.pdf",
+        "source": "assets/research/fellowship-study-design.pdf",
         "caption": "Study design",
         "alt": "Two workflows: compare vehicle-cell Y-gene and XIST expression with donor labels and other assays, and use bulk RNA sequencing to compare LINCS2020 drug responses within lineage.",
         "width": 1950,
@@ -550,7 +550,7 @@
       ],
       "figure": {
         "src": "assets/research/tahoe-y-calls.png",
-        "source": "https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/blob/main/analysis/part_c/note/figures/fig1_percell.pdf",
+        "source": "assets/research/tahoe-y-calls.pdf",
         "caption": "Per-cell Y calls in Tahoe-100M. Panel D follows the same cells as sequencing depth falls.",
         "alt": "Five panels compare a Y-expression threshold across cell lines and sequencing depths. Panel D shows more cells classified as Y-negative as fewer molecules are sampled.",
         "width": 1978,
@@ -1258,7 +1258,7 @@
     {
       "id": "p59_y_depth",
       "label": "Sequencing-depth results by cell line",
-      "url": "https://github.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/blob/main/verification/source_replay/part_c/percell/e1_thinning.tsv"
+      "url": "https://raw.githubusercontent.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/42bbcd1083e7750d193882208f9a06b918affd6c/verification/source_replay/part_c/percell/e1_thinning.tsv"
     }
   ]
 }
