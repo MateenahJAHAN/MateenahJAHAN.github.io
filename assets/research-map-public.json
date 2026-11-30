@@ -25,19 +25,19 @@
       "id": "csir_tcr",
       "label": "T-cell receptors and CAR-T response",
       "type": "project",
-      "summary": "With whole patients held out, DeepTCR’s median AUROC was 0.518 (range 0.386–0.737) across ten evaluations of the same 34 patients. Performance in an independent cohort remains untested.",
+      "summary": "August 2025–January 2026 CSIR-IGIB traineeship: 239,637 TCR records from 34 patients. The January report recorded exploratory sequence-level AUROC 0.754; this is not new-patient performance.",
       "source_ids": [
         "cv",
         "csir"
       ],
       "group": "Computational biology",
       "figure": {
-        "src": "assets/research/deeptcr-repeated-patient-auroc.png",
-        "source": "https://github.com/MateenahJAHAN/Final_Deliverable_DeepTCRResearch_Mateenah_Jahan_CSIR/blob/main/validation/repeated-patient-cv/REPORT.md",
-        "alt": "Patient-held-out AUROC across five splits for DeepTCR and a composition baseline.",
-        "caption": "Patient-held-out model evaluation",
-        "width": 2340,
-        "height": 855
+        "src": "assets/research/deeptcr-january-cohort.svg",
+        "source": "https://github.com/MateenahJAHAN/Final_Deliverable_DeepTCRResearch_Mateenah_Jahan_CSIR/blob/795920ed2caeeef82f5fc4000c2912a6cb82ff99/paper/main.pdf",
+        "alt": "January cohort:239,637 TCR records from34 patients;18 responders and16 nonresponders.",
+        "caption": "January traineeship cohort and analysis",
+        "width": 1200,
+        "height": 370
       }
     },
     {
@@ -190,7 +190,7 @@
       "id": "fatima",
       "label": "Fatima Fellowship",
       "type": "programme",
-      "summary": "2026 Fatima Fellowship. Marouen Ben Guebila mentored the project.",
+      "summary": "Selected in April 2026; mentored research began in May 2026 and continues. Marouen Ben Guebila mentored the project.",
       "source_ids": [
         "p59"
       ]
@@ -255,9 +255,9 @@
     },
     {
       "id": "tcr_output",
-      "label": "Patient-held-out validation",
+      "label": "January traineeship report",
       "type": "output",
-      "summary": "Across ten five-fold evaluations, median within-fold AUROC was 0.518 for DeepTCR and 0.386 for the sequence-composition baseline. DeepTCR ranked higher in nine matched evaluations.",
+      "summary": "Original report dated 11 January 2026; it records AUROC 0.754 for exploratory sequence-level analysis with patients represented in both training and test.",
       "source_ids": [
         "cv"
       ]
@@ -491,7 +491,7 @@
       "id": "myeloma",
       "type": "project",
       "label": "GPU-accelerated myeloma genomics",
-      "summary": "I worked with Ali Quidwai and other computational scientists at Icahn Mount Sinai on GPU processing, variant annotation, and reporting for the multiple myeloma team at the Mount Sinai Tisch Cancer Center.",
+      "summary": "November 2025–May 2026: voluntary collaboration with Ali Quidwai and other computational scientists at Icahn Mount Sinai on GPU processing, variant annotation, and reporting for the multiple myeloma team at the Mount Sinai Tisch Cancer Center.",
       "source_ids": [
         "myeloma_account",
         "myeloma_arch",
@@ -1052,8 +1052,8 @@
     },
     {
       "id": "csir",
-      "label": "CAR-T response code and report",
-      "url": "https://github.com/MateenahJAHAN/Final_Deliverable_DeepTCRResearch_Mateenah_Jahan_CSIR"
+      "label": "January project code",
+      "url": "https://github.com/MateenahJAHAN/Final_Deliverable_DeepTCRResearch_Mateenah_Jahan_CSIR/tree/795920ed2caeeef82f5fc4000c2912a6cb82ff99"
     },
     {
       "id": "deepcode",
@@ -1177,8 +1177,8 @@
     },
     {
       "id": "cv",
-      "label": "Patient-held-out evaluation",
-      "url": "https://github.com/MateenahJAHAN/Final_Deliverable_DeepTCRResearch_Mateenah_Jahan_CSIR/blob/main/validation/repeated-patient-cv/REPORT.md"
+      "label": "January traineeship report",
+      "url": "https://github.com/MateenahJAHAN/Final_Deliverable_DeepTCRResearch_Mateenah_Jahan_CSIR/blob/795920ed2caeeef82f5fc4000c2912a6cb82ff99/paper/main.pdf"
     },
     {
       "id": "drug_results",
