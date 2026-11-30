@@ -33,8 +33,8 @@
       "group": "Computational biology",
       "figure": {
         "src": "assets/research/deeptcr-january-cohort.svg",
-        "source": "https://github.com/MateenahJAHAN/Final_Deliverable_DeepTCRResearch_Mateenah_Jahan_CSIR/blob/795920ed2caeeef82f5fc4000c2912a6cb82ff99/paper/main.pdf",
-        "alt": "January cohort:239,637 TCR records from34 patients;18 responders and16 nonresponders.",
+        "source": "assets/papers/deeptcr-january-report.pdf",
+        "alt": "January cohort of 239,637 TCR records from 34 patients, including 18 responders and 16 nonresponders.",
         "caption": "January traineeship cohort and analysis",
         "width": 1200,
         "height": 370
@@ -240,7 +240,7 @@
       "type": "dataset",
       "summary": "239,637 TCRβ sequence records from 18 CAR-T responders and 16 nonresponders.",
       "source_ids": [
-        "csir"
+        "tcr_patient_counts"
       ]
     },
     {
@@ -257,9 +257,10 @@
       "id": "tcr_output",
       "label": "January traineeship report",
       "type": "output",
-      "summary": "Original report dated 11 January 2026; it records AUROC 0.754 for exploratory sequence-level analysis with patients represented in both training and test.",
+      "summary": "The January report recorded AUROC 0.754, the average of 100 test-epoch entries. Sequences from the same patients appeared in training and testing.",
       "source_ids": [
-        "cv"
+        "cv",
+        "tcr_january_notes"
       ]
     },
     {
@@ -1178,7 +1179,7 @@
     {
       "id": "cv",
       "label": "January traineeship report",
-      "url": "https://github.com/MateenahJAHAN/Final_Deliverable_DeepTCRResearch_Mateenah_Jahan_CSIR/blob/795920ed2caeeef82f5fc4000c2912a6cb82ff99/paper/main.pdf"
+      "url": "https://mateenahjahan.github.io/assets/papers/deeptcr-january-report.pdf"
     },
     {
       "id": "drug_results",
@@ -1259,6 +1260,16 @@
       "id": "p59_y_depth",
       "label": "Sequencing-depth results by cell line",
       "url": "https://raw.githubusercontent.com/MateenahJAHAN/Project-59-CMAP-Sex-Differences/42bbcd1083e7750d193882208f9a06b918affd6c/verification/source_replay/part_c/percell/e1_thinning.tsv"
+    },
+    {
+      "id": "tcr_patient_counts",
+      "label": "Patient counts and response labels",
+      "url": "https://raw.githubusercontent.com/MateenahJAHAN/Final_Deliverable_DeepTCRResearch_Mateenah_Jahan_CSIR/432a691a7a16f5b07349a9be78b669d3a03ad3cb/results/patient_summary_all.csv"
+    },
+    {
+      "id": "tcr_january_notes",
+      "label": "How to read the January result and figures",
+      "url": "https://github.com/MateenahJAHAN/Final_Deliverable_DeepTCRResearch_Mateenah_Jahan_CSIR#the-january-result"
     }
   ]
 }
